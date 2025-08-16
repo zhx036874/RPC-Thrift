@@ -1,0 +1,11 @@
+﻿  Building Custom Rule D:/thrift-calculator/CMakeLists.txt
+  advanced_client.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  Calculator.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  calculator_types.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  calculator_constants.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  正在生成代码...
+  advanced_client.vcxproj -> D:\thrift-calculator\build\Release\advanced_client.exe

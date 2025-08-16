@@ -1,0 +1,10 @@
+^D:\THRIFT-CALCULATOR\BUILD\CMAKEFILES\8A3B1E138434A2CF399411F9C146C4C3\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/thrift-calculator -BD:/thrift-calculator/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/thrift-calculator/build/ThriftCalculator.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

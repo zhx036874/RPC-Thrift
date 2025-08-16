@@ -1,0 +1,130 @@
+﻿  Building Custom Rule D:/thrift-calculator/CMakeLists.txt
+  client.cpp
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x55 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x9f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xa0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xa1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xa2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xb4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xb5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xb6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xb8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xb9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xba 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xbb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xbf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xc0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xc1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xd2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xd8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xd9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xda 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xdb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xdc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xde 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xdf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xe1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xe3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xea 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xec 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xed 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xef 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xf2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xf3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xfa 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xfb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xfc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xfd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xfe 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0xff 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x100 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x101 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x102 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x104 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x107 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x109 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x10a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x10b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x112 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x113 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x117 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x118 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x11b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x11c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x11e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x11f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x120 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x121 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x128 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x129 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x12a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x12b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x12e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x12f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x130 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x132 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x133 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x424 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x425 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x428 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x42b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x48e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x48f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x492 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x493 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x4f5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x4f6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x4f9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x4fc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x55c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x55d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x560 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x561 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x562 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x563 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5cb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5d1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5d4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\thrift-calculator\src\client.cpp : warning C4828: 文件包含在偏移 0x5d5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  Calculator.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  calculator_types.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  calculator_constants.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  正在生成代码...
+thriftmt.lib(TTransportException.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TTransportException.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TProtocol.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TProtocol.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TSocket.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TSocket.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TBufferTransports.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TBufferTransports.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TOutput.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TOutput.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TConcurrentClientSyncInfo.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TConcurrentClientSyncInfo.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TApplicationException.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TApplicationException.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(GetTimeOfDay.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(GetTimeOfDay.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(TWinsockSingleton.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(TWinsockSingleton.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(StdMutex.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(StdMutex.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(StdMonitor.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(StdMonitor.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+thriftmt.lib(Util.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(client.obj 中)
+thriftmt.lib(Util.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(client.obj 中)
+LINK : warning LNK4098: 默认库“LIBCMT”与其他库的使用冲突；请使用 /NODEFAULTLIB:library
+D:\thrift-calculator\build\Debug\calculator_client.exe : fatal error LNK1319: 检测到 24 个不匹配项

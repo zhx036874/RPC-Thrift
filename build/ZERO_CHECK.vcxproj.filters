@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\thrift-calculator\build\CMakeFiles\8a3b1e138434a2cf399411f9c146c4c3\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4DCC11D0-F35F-3BC4-A8B1-53F36EAA5B8C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

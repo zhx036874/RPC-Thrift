@@ -1,0 +1,36 @@
+﻿  Building Custom Rule D:/thrift-calculator/CMakeLists.txt
+  advanced_client.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  Calculator.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  calculator_types.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  calculator_constants.cpp
+  The use of BOOST_*_ENDIAN and BOOST_BYTE_ORDER is deprecated. Please include <boost/predef/other/endian.h> and use BOOST_ENDIAN_*_BYTE instead
+  正在生成代码...
+thriftmt.lib(TTransportException.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TTransportException.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TProtocol.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TProtocol.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TSocket.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TSocket.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TBufferTransports.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TBufferTransports.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TOutput.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TOutput.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TConcurrentClientSyncInfo.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TConcurrentClientSyncInfo.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TApplicationException.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TApplicationException.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(GetTimeOfDay.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(GetTimeOfDay.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(TWinsockSingleton.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(TWinsockSingleton.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(StdMutex.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(StdMutex.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(StdMonitor.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(StdMonitor.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+thriftmt.lib(Util.obj) : error LNK2038: 检测到“_ITERATOR_DEBUG_LEVEL”的不匹配项: 值“0”不匹配值“2”(advanced_client.obj 中)
+thriftmt.lib(Util.obj) : error LNK2038: 检测到“RuntimeLibrary”的不匹配项: 值“MT_StaticRelease”不匹配值“MTd_StaticDebug”(advanced_client.obj 中)
+LINK : warning LNK4098: 默认库“LIBCMT”与其他库的使用冲突；请使用 /NODEFAULTLIB:library
+D:\thrift-calculator\build\Debug\advanced_client.exe : fatal error LNK1319: 检测到 24 个不匹配项

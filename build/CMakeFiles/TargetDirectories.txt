@@ -1,0 +1,5 @@
+D:/thrift-calculator/build/CMakeFiles/calculator_server.dir
+D:/thrift-calculator/build/CMakeFiles/calculator_client.dir
+D:/thrift-calculator/build/CMakeFiles/advanced_client.dir
+D:/thrift-calculator/build/CMakeFiles/ALL_BUILD.dir
+D:/thrift-calculator/build/CMakeFiles/ZERO_CHECK.dir
